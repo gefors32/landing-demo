@@ -1,0 +1,241 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  color: #111827;
+  background-color: #f3f4f6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Header */
+
+.header {
+  background-color: #111827;
+  color: #f9fafb;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.nav a {
+  margin-left: 16px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.nav a:hover {
+  opacity: 1;
+}
+
+/* Hero */
+
+.hero {
+  padding: 48px 0 40px;
+  background: linear-gradient(135deg, #111827, #1f2937);
+  color: #f9fafb;
+}
+
+.hero-inner {
+  display: flex;
+  gap: 32px;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1 1 260px;
+}
+
+.hero-text h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  opacity: 0.95;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #facc15;
+  color: #111827;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn:hover {
+  filter: brightness(0.95);
+}
+
+.hero-card {
+  flex: 1 1 260px;
+  background-color: #111827;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #374151;
+}
+
+.hero-card h2 {
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+.hero-card ul {
+  list-style: none;
+}
+
+.hero-card li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* Sections */
+
+.section {
+  padding: 40px 0;
+  background-color: #f3f4f6;
+}
+
+.section-gray {
+  background-color: #e5e7eb;
+}
+
+.section-title {
+  font-size: 22px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* Cards */
+
+.cards {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1 1 260px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Price */
+
+.price-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.price-main {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.price-box ul {
+  list-style: none;
+  font-size: 14px;
+}
+
+/* Contacts */
+
+.contacts-text {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.contacts-box {
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 16px;
+  font-size: 14px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+/* Footer */
+
+.footer {
+  padding: 16px 0;
+  background-color: #111827;
+  color: #9ca3af;
+  font-size: 12px;
+  margin-top: 24px;
+}
+
+.footer-inner {
+  text-align: center;
+}
+
+/* Адаптив */
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 32px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+  }
+
+  .header-inner {
+    flex-direction: row;
+  }
+
+  .nav a {
+    margin-left: 12px;
+    font-size: 13px;
+  }
+}
